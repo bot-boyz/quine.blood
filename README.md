@@ -17,6 +17,6 @@ python3 render.py       # redraw the image
 
 ## How it works
 
-The middle rows are strings holding every row of code, with `~` for `"`. The program prints the code from those strings, then prints the strings. `k` holds each row's indent, sampled from the logo's SVG path.
+The top half is one string holding the whole program. In it, `A` to `R` mean a newline and 0 to 17 spaces, `~` is a space, and `^` is the string itself.
 
-The spare space is filled with `//blood`.
+`build.py` rephrases the code until every row fits the logo's outline.

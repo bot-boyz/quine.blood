@@ -5,7 +5,7 @@ from html import escape
 
 CW, CH, PAD = 12, 24, 120   # cell size matches the 1:2 cell build.py assumes
 
-lines = open("quine.blood").read().splitlines()
+lines = open("quine.blood").read().strip("\n").splitlines()
 width = max(map(len, lines)) * CW + 2 * PAD
 height = len(lines) * CH + 2 * PAD
 # Placing characters one by one keeps the shape whatever the font's advance width.
