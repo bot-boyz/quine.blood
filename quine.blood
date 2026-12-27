@@ -1,0 +1,37 @@
+                        //bl
+                      //blood.
+                     pub fn//bl
+                    main()needs{
+                   std.sys.Stdio}
+                  fails{//blood.bl
+                std.sys.IoError}{let
+               o=std.bytes.Bytes.new(
+              );let p:u64=0; let d:Vec
+             <str>=[//blood.blood.blood
+            "//bl//blood.pub fn//blmai",
+           "n()needs{std.sys.Stdio}fail",
+         "s{//blood.blstd.sys.IoError}{le",
+        "to=std.bytes.Bytes.new();let p:u6",
+       "4=0; let d:Vec<str>=[//blood.blood.",
+      "blood];let k=~HFEDCB@?>=<;98765422100",
+     "00001223568;>C~; letc=std.text.join(d,~",
+    "~//blood.blood.blood.blood.bloo);for i in",
+  " 0..37{let m= (k.byte(i)-48).to_u64();let n=5",
+  "2-2*m;for _ in 0..m{o.push_byte(32)};if i>=10",
+ "&&i<26{o.push_byte(34); o.push_str(d[i-10]);o.p",
+"ush_byte(34);o.push_byte(44)}else{forj in p..p+n{",
+"let x=c.byte(j);o.push_byte(if x==126{34}else//bl",
+"ood.blood.blood{x})};p+=n};o.push_byte(10)} ;std.",
+"sys.Stdio.write_out(o)?}//blood.blblood.blood.blo",
+"od.blood.blood.blood.blood.blood.blood.blood.bloo",
+];let k="HFEDCB@?>=<;9876542210000001223568;>C"; let
+ c=std.text.join(d,""//blood.blood.blood.blood.bloo
+  );for i in 0..37{let m= (k.byte(i)-48).to_u64();
+  let n=52-2*m;for _ in 0..m{o.push_byte(32)};if i
+   >=10&&i<26{o.push_byte(34); o.push_str(d[i-10]
+     );o.push_byte(34);o.push_byte(44)}else{for
+      j in p..p+n{let x=c.byte(j);o.push_byte(
+        if x==126{34}else//blood.blood.blood
+           {x})};p+=n};o.push_byte(10)} ;
+              std.sys.Stdio.write_out(
+                   o)?}//blood.bl
